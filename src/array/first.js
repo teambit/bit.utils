@@ -10,6 +10,6 @@
  *   first(['a', 'b', 'c']) // => 'a'
  */
 export default function first(array: any[]): ?any {
-  if (array && array[0]) return array[0];
+  if (array && 0 in array) return array[0];
   return null;
 };
